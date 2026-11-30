@@ -1,3 +1,8 @@
+Name: Harsh Katkar
+Email: 1262252751@mitwpu.edu.in 
+Video: https://drive.google.com/file/d/19uWQF5mhHmsAAxLy-hhR1Mo3b-A5rmAS/view?usp=sharing
+Run: python checker.py "../ridgeline_data_pack"
+
 # Weather Station Network Health Checker
 
 ## Project Overview
