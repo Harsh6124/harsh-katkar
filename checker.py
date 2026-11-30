@@ -27,7 +27,6 @@ OUTPUT_COLUMNS = [
     "note",
 ]
 
-# Broad screening limits, not absolute climate-validity limits.
 LIMITS = {
     "temp_c": (-60, 70),
     "rh_pct": (0, 100),
