@@ -1,0 +1,16 @@
+
+# Original dataset - do not upload
+ridgeline_data_pack/
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# Temporary files
+*.tmp
+.DS_Store
